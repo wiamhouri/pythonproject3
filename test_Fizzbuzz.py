@@ -4,7 +4,7 @@ from Fizzbuzz import Fizzbuzz
 @pytest.mark.parametrize(
     'input_value,expected_output',
     [git branch -M main
-git push -u origin main
+     git push-u origin main
 
         (0, 'fizzbuzz'), (2, '2'), (3, 'fizz'), (5, 'buzz'),
         (9, 'fizz'), (10, 'buzz'), (15, 'fizzbuzz'), (18, 'fizz'),
